@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AMURE — Moda feminina minimalista. Peças atemporais para a mulher contemporânea." />
+  <title>AMURE — Moda Feminina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- navegação principal -->
+  <header class="nav" id="nav">
+    <div class="nav__left">
+      <button class="nav__menu-btn" id="menuBtn" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <a href="#" class="nav__logo">AMURE</a>
+    <div class="nav__right">
+      <button class="nav__icon-btn" id="searchBtn" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="nav__icon-btn nav__cart-btn" id="cartBtn" aria-label="Carrinho">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- menu mobile -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#colecoes" class="mobile-menu__link">Coleções</a></li>
+      <li><a href="#produtos" class="mobile-menu__link">Produtos</a></li>
+      <li><a href="#sobre" class="mobile-menu__link">Sobre</a></li>
+      <li><a href="#contato" class="mobile-menu__link">Contato</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__overlay" id="menuOverlay"></div>
+
+  <!-- busca fullscreen -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-overlay__close" id="searchClose">✕</button>
+    <input type="text" class="search-overlay__input" id="searchInput" placeholder="O que você procura?" autocomplete="off" />
+    <p class="search-overlay__hint">Pressione Enter para buscar</p>
+  </div>
+
+  <main>
+
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img src="hero.png" alt="Mulher em vestido creme minimalista" class="hero__img" id="heroImg" />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content">
+        <span class="hero__eyebrow">Coleção Verão 2025</span>
+        <h1 class="hero__title">A elegância<br /><em>do silêncio</em></h1>
+        <p class="hero__desc">Peças que falam por si.<br />Sem excesso, sem ruído.</p>
+        <div class="hero__ctas">
+          <a href="#produtos" class="btn btn--primary">Explorar Coleção</a>
+          <a href="#sobre" class="btn btn--ghost">Nossa história</a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span>Rolar</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- faixa animada -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-strip__track">
+        <span>Envio grátis acima de R$400</span>
+        <span aria-hidden="true">·</span>
+        <span>Tecidos naturais e sustentáveis</span>
+        <span aria-hidden="true">·</span>
+        <span>Troca em até 30 dias</span>
+        <span aria-hidden="true">·</span>
+        <span>Costura artesanal brasileira</span>
+        <span aria-hidden="true">·</span>
+        <span>Envio grátis acima de R$400</span>
+        <span aria-hidden="true">·</span>
+        <span>Tecidos naturais e sustentáveis</span>
+        <span aria-hidden="true">·</span>
+        <span>Troca em até 30 dias</span>
+        <span aria-hidden="true">·</span>
+        <span>Costura artesanal brasileira</span>
+        <span aria-hidden="true">·</span>
+      </div>
+    </div>
+
+    <!-- coleções -->
+    <section class="collections" id="colecoes">
+      <div class="section-header">
+        <span class="section-label">Universo AMURE</span>
+        <h2 class="section-title">Nossas Coleções</h2>
+      </div>
+      <div class="collections__grid">
+        <div class="collection-card collection-card--tall" style="background-color: #f5f0ea;">
+          <div class="collection-card__content">
+            <span class="collection-card__tag">Essenciais</span>
+            <h3 class="collection-card__title">Básicos Atemporais</h3>
+            <a href="#produtos" class="collection-card__link">Ver tudo →</a>
+          </div>
+        </div>
+        <div class="collection-card" style="background-color: #e8e0d6;">
+          <div class="collection-card__content">
+            <span class="collection-card__tag">Destaque</span>
+            <h3 class="collection-card__title">Verão 2025</h3>
+            <a href="#produtos" class="collection-card__link">Ver tudo →</a>
+          </div>
+        </div>
+        <div class="collection-card" style="background-color: #d6cfc6;">
+          <div class="collection-card__content">
+            <span class="collection-card__tag">Exclusivo</span>
+            <h3 class="collection-card__title">Edição Limitada</h3>
+            <a href="#produtos" class="collection-card__link">Ver tudo →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- produtos -->
+    <section class="products" id="produtos">
+      <div class="section-header">
+        <span class="section-label">Novidades</span>
+        <h2 class="section-title">Peças em destaque</h2>
+        <div class="products__filters">
+          <button class="filter-btn filter-btn--active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="blusas">Blusas</button>
+          <button class="filter-btn" data-filter="calcas">Calças</button>
+          <button class="filter-btn" data-filter="vestidos">Vestidos</button>
+          <button class="filter-btn" data-filter="casacos">Casacos</button>
+        </div>
+      </div>
+      <div class="products__grid" id="productsGrid">
+
+        <article class="product-card" data-category="blusas" id="product-1">
+          <div class="product-card__img-wrap">
+            <img src="product-blouse.png" alt="Blusa Linho Bege" class="product-card__img" loading="lazy" />
+            <div class="product-card__actions">
+              <button class="product-card__wish" aria-label="Favoritar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <button class="product-card__quick" data-id="1">Adicionar</button>
+            </div>
+            <span class="product-card__badge">Novo</span>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Blusa Linho Natural</h3>
+            <p class="product-card__sub">Coleção Verão / Bege</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">R$ 289,00</span>
+              <div class="product-card__sizes">
+                <button class="size-btn" aria-label="Tamanho PP">PP</button>
+                <button class="size-btn" aria-label="Tamanho P">P</button>
+                <button class="size-btn" aria-label="Tamanho M">M</button>
+                <button class="size-btn" aria-label="Tamanho G">G</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="calcas" id="product-2">
+          <div class="product-card__img-wrap">
+            <img src="product-pants.png" alt="Calça Wide Leg Preta" class="product-card__img" loading="lazy" />
+            <div class="product-card__actions">
+              <button class="product-card__wish" aria-label="Favoritar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <button class="product-card__quick" data-id="2">Adicionar</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Calça Wide Leg</h3>
+            <p class="product-card__sub">Essenciais / Preto</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">R$ 349,00</span>
+              <div class="product-card__sizes">
+                <button class="size-btn" aria-label="Tamanho 36">36</button>
+                <button class="size-btn" aria-label="Tamanho 38">38</button>
+                <button class="size-btn" aria-label="Tamanho 40">40</button>
+                <button class="size-btn" aria-label="Tamanho 42">42</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="vestidos" id="product-3">
+          <div class="product-card__img-wrap">
+            <img src="product-dress.png" alt="Vestido Slip Off White" class="product-card__img" loading="lazy" />
+            <div class="product-card__actions">
+              <button class="product-card__wish" aria-label="Favoritar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <button class="product-card__quick" data-id="3">Adicionar</button>
+            </div>
+            <span class="product-card__badge product-card__badge--sale">−20%</span>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Vestido Slip Acetinado</h3>
+            <p class="product-card__sub">Verão 2025 / Off White</p>
+            <div class="product-card__footer">
+              <div>
+                <span class="product-card__price">R$ 399,00</span>
+                <span class="product-card__price-old">R$ 499,00</span>
+              </div>
+              <div class="product-card__sizes">
+                <button class="size-btn" aria-label="Tamanho P">P</button>
+                <button class="size-btn" aria-label="Tamanho M">M</button>
+                <button class="size-btn" aria-label="Tamanho G">G</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="casacos" id="product-4">
+          <div class="product-card__img-wrap">
+            <img src="product-coat.png" alt="Casaco Camel Oversized" class="product-card__img" loading="lazy" />
+            <div class="product-card__actions">
+              <button class="product-card__wish" aria-label="Favoritar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+              <button class="product-card__quick" data-id="4">Adicionar</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Casaco Camel Oversized</h3>
+            <p class="product-card__sub">Edição Limitada / Camel</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">R$ 689,00</span>
+              <div class="product-card__sizes">
+                <button class="size-btn" aria-label="Tamanho P">P</button>
+                <button class="size-btn" aria-label="Tamanho M">M</button>
+                <button class="size-btn" aria-label="Tamanho G">G</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- sobre / manifesto -->
+    <section class="manifesto" id="sobre">
+      <div class="manifesto__inner">
+        <span class="section-label">Quem somos</span>
+        <blockquote class="manifesto__quote">
+          "Acreditamos que a moda não precisa gritar<br />para ser ouvida."
+        </blockquote>
+        <p class="manifesto__text">A AMURE nasceu do desejo de criar peças que atravessam o tempo. Cada tecido é selecionado com cuidado, cada costura é intencional. Nossa roupa é feita para a mulher que sabe quem ela é — e não precisa provar isso para ninguém.</p>
+        <div class="manifesto__stats">
+          <div class="stat">
+            <span class="stat__number">2018</span>
+            <span class="stat__label">Fundada em SP</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">100%</span>
+            <span class="stat__label">Fibras naturais</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">12k+</span>
+            <span class="stat__label">Clientes felizes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter" id="contato">
+      <div class="newsletter__inner">
+        <span class="section-label">Fique por dentro</span>
+        <h2 class="newsletter__title">Antes de todo mundo</h2>
+        <p class="newsletter__desc">Cadastre-se e receba lançamentos, promoções exclusivas e histórias por trás das peças.</p>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <input type="email" class="newsletter__input" id="emailInput" placeholder="seu@email.com" required aria-label="E-mail" />
+          <button type="submit" class="btn btn--primary newsletter__submit">Quero receber</button>
+        </form>
+        <p class="newsletter__privacy">Sem spam. Cancelamento a qualquer momento.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- carrinho (drawer) -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Seu carrinho</h2>
+      <button class="cart-drawer__close" id="cartClose" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <p>Seu carrinho está vazio.</p>
+      </div>
+      <ul class="cart-items" id="cartItems"></ul>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">R$ 0,00</span>
+      </div>
+      <button class="btn btn--primary cart-drawer__checkout">Finalizar compra</button>
+      <p class="cart-drawer__shipping">Frete grátis para compras acima de R$400</p>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- notificação toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__logo">AMURE</span>
+        <p class="footer__tagline">Moda feminina minimalista.<br />Feita para durar.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <div class="footer__col">
+          <h4>Loja</h4>
+          <ul>
+            <li><a href="#colecoes">Coleções</a></li>
+            <li><a href="#produtos">Novidades</a></li>
+            <li><a href="#">Promoções</a></li>
+            <li><a href="#">Guia de tamanhos</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#">Sustentabilidade</a></li>
+            <li><a href="#">Trabalhe conosco</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Ajuda</h4>
+          <ul>
+            <li><a href="#">Trocas e devoluções</a></li>
+            <li><a href="#">Rastrear pedido</a></li>
+            <li><a href="#">Política de privacidade</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 AMURE. Todos os direitos reservados.</p>
+      <p>Desenvolvido com ♡ no Brasil</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
